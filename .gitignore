@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+env/
+venv/
+
+# Dataset folders
+Train/
+test/
+
+# Database
+user_data.db
+
+# Model files (if large)
+*.h5
+*.keras
+
+# Environment variables
+.env
